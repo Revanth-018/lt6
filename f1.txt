@@ -1,2 +1,3 @@
 first file master
 some chnges in file master
+new chnges in file master
